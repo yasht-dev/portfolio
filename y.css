@@ -1,0 +1,402 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: Nunito;
+    color: white;
+}
+
+.header {
+    background-image: url(img/back.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+
+
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 25px;
+    color: yellow;
+}
+
+
+.header .nav {
+    padding: 30px;
+    text-decoration: none;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+
+.header .nav ul li {
+    text-decoration-style: none;
+    display: inline;
+}
+
+.header .nav ul li a {
+    padding: 15px;
+}
+
+.header .nav ul li:hover {
+    color: yellow;
+    
+    transition-duration: 1s;
+
+}
+
+.mobile-nav{
+    display: none;
+}
+
+.header .textbox {
+    position: relative;
+    top: 150px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 400;
+    padding: 20px;
+    line-height: 60px;
+}
+
+.header .textbox h3 {
+    font-size: 60px;
+    font-weight: 100;
+}
+
+.header .textbox span {
+    color: yellow;
+}
+
+.header .textbox .btn {
+    width: 90px;
+    height: 40px;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 0px;
+    background-color: yellow;
+    margin: 20px;
+}
+
+.header .textbox .btn:hover {
+    background-color: white;
+    transition-duration: 1s;
+}
+
+
+.header2 {
+    background-color: rgb(11, 11, 11);
+    text-align: center;
+    padding: 50px;
+}
+
+.header2 .service {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+
+.header2 .service .ser {
+    width: 400px;
+    height: 300px;
+    margin: 20px;
+    background-color: rgba(240, 248, 255, 0.3);
+    border-radius: 10px;
+}
+
+.header2 .service .ser img {
+    width: 100px;
+    padding: 10px;
+}
+
+.header2 .service .ser h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(236, 236, 67);
+}
+
+.header2 .service .ser p {
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 100;
+    padding: 10px;
+}
+
+.header2 h2 {
+    font-size: 35px;
+    font-weight: 400;
+    padding: 50px;
+    color: rgb(255, 255, 255);
+
+}
+
+
+.header3 h2 {
+    font-size: 35px;
+    font-weight: 400;
+    padding: 50px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+
+}
+
+.header3 {
+    text-align: cente;
+    
+    padding: 50px;
+    background-color: black;
+}
+
+.header3 .main img {
+    width: 500px;
+    padding: 30px;
+}
+
+.header3 .main {
+    display: flex;
+    align-items: center;
+    
+}
+
+.header3 .main .righte {
+    width: 50%;
+}
+
+.header3 .main .righte h1 {
+    font-weight: 500;
+}
+
+.header3 .main .righte h3 {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.header3 .main .righte p {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.header3 .main .righte .btn {
+    width: 90px;
+    height: 40px;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 0px;
+    background-color: rgb(255, 255, 255);
+}
+
+.header3 .main .righte .btn:hover {
+    background-color: yellow;
+    transition-duration: 1s;
+}
+
+.header4 {
+    background-color: rgba(11, 11, 11);
+    text-align: center;
+    padding: 50px;
+
+
+}
+
+.header4 h2 {
+    font-size: 35px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.header4 .head .main {
+    width: 90px;
+    height: 130px;
+    background-color: rgba(36, 36, 36, 0.351);
+    margin: 20px;
+    border-radius: 40px;
+}
+
+
+.header4 .head .main img{
+    width: 50px;
+    padding: 15px;
+}
+.header4 .head .main p{
+    font-size: 20px;
+}
+.header4 .head .main h4{
+       padding-top: 20px;
+}
+.header4 .head {
+    display: flex;
+    justify-content: space-evenly;   
+     flex-wrap: wrap;
+     align-items: baseline;
+}
+.header5{
+     background-color: rgb(0, 0, 0);
+    padding: 50px;
+}
+.header5 h2{
+    font-size: 35px;
+    font-weight: 400;
+    padding: 50px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.header5 .head-data .project{
+    width: 300px;
+    height: 250px;
+    background-color: rgba(64, 64, 64, 0.351);;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 10px
+}
+.header5 .head-data{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 15px;
+    
+}
+
+.header5 .head-data .project img{
+    width: 100%;
+    border-radius: 10px;
+    
+}
+.header5 .head-data .project p{
+    color: rgba(255, 255, 255, 0.644);
+}
+
+.header6 {
+    background-color: rgb(0, 0, 0);
+    padding: 50px;
+}
+.header6 h2{
+     font-size: 35px;
+    font-weight: 400;
+    padding: 50px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.header6 .head {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.header6 .head .righte form .form-group input{
+    padding: 5px;
+    font-size: 15px;
+    width: 95%;
+    height: 30px;
+    margin: 10px 0px 10px 0px;
+    border-radius: 10px;
+    border: 0px;
+    background-color: rgba(255, 255, 255, 0.163);
+
+}
+.header6 .head .righte form .form-group label{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.header6 .head .righte form .btn-form .btn{
+    width: 80px;
+    height: 40px;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 0px;
+    background-color: yellow;
+    margin-top: 10px;
+}
+
+.header6 .head .righte form .btn-form .btn:hover{
+     background-color: white;
+    transition-duration: 1s;
+}
+
+.header6 .head .left h3{
+    font-size: 25px;
+    font-weight: 400;
+    color: yellow;
+}
+
+
+@media only screen and (max-width: 780px){
+    .mob-nav{
+        display: none;
+    }
+
+
+    .mobile-nav{
+    padding: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    list-style: none;
+    background-color: rgb(237, 237, 98);
+    width: 300px;
+    height: 250px;
+    text-align: center;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.mobile-nav li{
+    color: black;
+    padding: 11px;
+}
+.mobile-nav li:hover{
+    font-size:22px;
+    color: brown;
+}
+
+.mobile-nav-active{
+    display: block;
+}
+
+
+
+.header3 .main {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+.header3 .main img {
+    width: 100%;
+    padding: 0px;
+}
+.header3 .main .righte {
+    width: 100%;
+    text-align: center;
+}
+.header3 .main .righte h1{
+    display: none;
+}
+.header3 .main .righte h3{
+    display: none;
+}
+.header6 .head .left{
+    padding: 15px;
+    text-align: center;
+}
+.header6 .head{
+    flex-direction: column;
+}
+
+.header6 .head .righte form .btn-form{
+   justify-self: center;
+}
+
+}
